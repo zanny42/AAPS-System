@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Adds the MySql.Data provider so MySql.Data.MySqlClient is available -->
+    <PackageReference Include="MySql.Data" Version="8.1.0" />
+  </ItemGroup>
+</Project>

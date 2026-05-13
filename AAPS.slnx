@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AAPS/AAPS.csproj" />
+  <Project Path="TestProject5/TestProject5.csproj" Id="ce316e23-f2e4-4534-bbdd-213a89c34e04" />
+</Solution>
